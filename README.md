@@ -4,6 +4,8 @@
 > **This is a public partial version of the project.**
 > About half of the source files — including **all page markup, all styles, UI graphics, the item-rendering backend and the item database** — are intentionally **not included**.
 > The repository does **not** run as-is and is published only to present the project. The full source is kept private.
+>
+> 💬 **Interested in the full version?** Contact me on Telegram: [@ambiexc](https://t.me/ambiexc)
 
 ### About  
 
@@ -45,3 +47,9 @@ Specifically current project represents main page for trading, and including:
 | Trade window and item-card scripts | `src/js/cld.js`, `src/js/idr.js`, `src/js/flt.js`, `src/js/clp.js` |
 | UI graphics | `src/img/` |
 | Items database | `src/730.json` |
+
+---
+
+### Full version
+
+If you are interested in the full version of this project, contact me on Telegram: [@ambiexc](https://t.me/ambiexc)
